@@ -5,6 +5,4 @@ Welcome to the Developers-Guide- wiki!
 
 ### Project Setup
 > [React Setup](https://github.com/dheeraj-fedtec/Developers-Guide/wiki/Setting-up-React-JS-Application)
-
-### API Setup
-[API Setup](https://github.com/dheeraj-fedtec/Developers-Guide/wiki/API-Setup)
+> [API Setup](https://github.com/dheeraj-fedtec/Developers-Guide/wiki/API-Setup)
