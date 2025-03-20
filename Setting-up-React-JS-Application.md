@@ -31,6 +31,7 @@ To run the front-end, you will need to first install the node dependencies. To d
 > `npm i`
 > `npm run build`
 > `npm run dev`
+
 The first two commands, `npm i` and `npm run build` are only needed when there are packages added to the project. If no new packages are added, only npm run dev is enough.
 
 After the frontend launches, the application will be running.
