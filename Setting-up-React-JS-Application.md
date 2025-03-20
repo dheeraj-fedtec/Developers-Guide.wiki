@@ -42,7 +42,7 @@ The first two commands, `npm i` and `npm run build` are only needed when there a
 
 After the frontend launches, the application will be running.
 
-##Connecting to the Backend
+## Connecting to the Backend
 
 For Local Development, if your services are running on local machine, and you want portal to consume that local service you need to specify service url in the vite.config.js by updating the target url
 
