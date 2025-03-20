@@ -18,15 +18,16 @@ This is done through your GitHub account. To do so, follow [this guide](https://
 
 The project has a NuGet.config file that reads your PAT from the environment variables. Hence, create these environment variables:
 
-GITHUB_FT_USERNAME Set this to your GitHub username.
-GITHUB_FT_TOKEN Set this to the PAT generated.
+`GITHUB_FT_USERNAME` Set this to your GitHub username.
+
+`GITHUB_FT_TOKEN` Set this to the PAT generated.
 
 If these environment variables are not in place, Visual Studio will prompt for credentials to access the artifactory. Your GitHub username and your PAT are those credentials.
 
 ### Running the Project
 Since the project runs a front-end and a back-end, these need to be launched independently. To run the backend, launch the project as any other .NET project.
 
-To run the front-end, you will need to first install the node dependencies. To do so, navigate to {solution location}/AmeriCorps.MemberPortal/ClientApp, and from there run
+To run the front-end, you will need to first install the node dependencies. To do so, navigate to `{solution location}/AmeriCorps.MemberPortal/ClientApp`, and from there run
 
 > `npm i`
 > `npm run build`
