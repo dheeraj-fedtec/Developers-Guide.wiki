@@ -57,3 +57,7 @@ server: {
     },
   }
 ```
+
+## Routing
+
+Navigating through the application is managed via a centralized route configuration. The URLs for different pages are defined in {solution location}/AmeriCorps.MemberPortal/ClientApp/src/utils/Routes.ts. Each route is mapped to a corresponding component, which can be found in ~/src/App.jsx.
